@@ -1,0 +1,44 @@
+import MainHeading from "@/components/main-heading";
+import React from "react";
+
+function BestSellers() {
+  const bestSellers = [
+    {
+      id: crypto.randomUUID(),
+      name: "chicken Burger",
+      description: "Chicken burger with cheese and delicious potato bun",
+      basePrice: 14,
+      image: "/public/assets/images/food/ch.jpeg",
+    },
+    {
+      id: crypto.randomUUID(),
+      name: "Meat Burger",
+      description: "cheese Meat burger with delicious potato bun",
+      basePrice: 15,
+      image: "/public/assets/images/food/beef.jpeg",
+    },
+    {
+      id: crypto.randomUUID(),
+      name: "dynamit Checken",
+      description: "Chicken burger with cheese and delicious potato bun",
+      basePrice: 14,
+      image: "/public/assets/images/food/dynamit_ch.jpeg",
+    },
+  ];
+  return (
+    <section>
+      <div className="container">
+        <div className="text-center mb-4">
+          <MainHeading title="Our Best Sellers" subTitle="Check Out" />
+        </div>
+        <div>
+          <ul>
+            <be
+          </ul>
+        </div>
+      </div>
+    </section>
+  );
+}
+
+export default BestSellers;

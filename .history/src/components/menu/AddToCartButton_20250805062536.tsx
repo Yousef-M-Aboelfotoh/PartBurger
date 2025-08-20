@@ -1,0 +1,54 @@
+"use client";
+
+import Image from "next/image";
+import { Button } from "../ui/button";
+import {
+  Dialog,
+  DialogClose,
+  DialogContent,
+  DialogDescription,
+  DialogFooter,
+  DialogHeader,
+  DialogTitle,
+  DialogTrigger,
+} from "@/components/ui/dialog";
+
+function AddToCartButton({ item }: { item: any }) {
+  return (
+    <Dialog>
+      <form>
+        <DialogTrigger asChild>
+          <Button
+            type="button"
+            size="lg"
+            className="mt-4 text-white rounded-full !px-8"
+          >
+            <span>Add To Cart</span>
+          </Button>
+        </DialogTrigger>
+        <DialogContent className="sm:max-w-[425px]">
+          <DialogHeader>
+            <Image src={item.image} alt={item.name} width={200} height={200} />
+           <DialogTitle>
+            <
+           </DialogTitle>
+            <DialogDescription>
+             {item.description}
+            </DialogDescription>
+          </DialogHeader>
+          <div className="grid gap-4">
+            <div className="grid gap-3">test</div>
+          </div>
+          <DialogFooter>
+            <DialogClose asChild>
+              <Button variant="outline">Cancel</Button>
+            </DialogClose>
+            <Button type="submit">Save changes</Button>
+          </DialogFooter>
+        </DialogContent>
+      </form>
+    </Dialog>
+  );
+}
+
+export default AddToCartButton;

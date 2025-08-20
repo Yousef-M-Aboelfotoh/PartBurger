@@ -1,0 +1,24 @@
+import MainHeading from "@/components/main-heading";
+import React from "react";
+
+function BestSellers() {
+  const bestSellers = [
+    {
+      id:crypto.randomUUID() ,
+      name : "chicken Burger" ,
+      description : "Chicken burger with cheese and delicious potato bun"
+      basePrise
+    }
+  ]
+  return (
+    <section>
+      <div className="container">
+        <div className="text-center mb-4">
+          <MainHeading title="Our Best Sellers" subTitle="Check Out" />
+        </div>
+      </div>
+    </section>
+  );
+}
+
+export default BestSellers;

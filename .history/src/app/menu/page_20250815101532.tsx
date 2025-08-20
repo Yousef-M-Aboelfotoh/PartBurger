@@ -1,0 +1,21 @@
+import { db } from "@/lib/prisma";
+import { getProductByCategory } from "@/server/db/products";
+import React from "react";
+
+async function MenuPage() {
+  const categores = await getProductByCategory();
+
+  return (
+    <main>
+      {categores.map((cat) => (
+        <section key={cat.id}>
+          <div className="container">
+            <h1>{cat.name}</h1>
+          </div>
+        </section>
+      ))}
+    </main>
+  );
+}
+
+export default MenuPage;

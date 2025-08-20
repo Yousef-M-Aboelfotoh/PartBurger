@@ -1,0 +1,17 @@
+// next image component helps img sizeing and frams
+import Image from "next/image";
+
+function Hero() {
+  return (
+    <section>
+      <div className="container">
+        <div></div>
+        <div>
+            <Image src={}/>
+        </div>
+      </div>
+    </section>
+  );
+}
+
+export default Hero;

@@ -1,0 +1,28 @@
+// next image component helps img sizeing and frams
+import Image from "next/image";
+
+function Hero() {
+  return (
+    <section className="flex justify-between items-center">
+      <div className="container grid grid-cols-1 md:grid-cols-2">
+        <div className="md:py-12 ">
+          <h1 className="text-4xl font-semibold">{hero.title}</h1>
+          <p className="text-accent my-4">{hero.description}</p>
+          {/* hero button */}
+          {/* hero button */}
+        </div>
+        <div className="relative hidden md:block">
+          <Image
+            src="/assets/images/burger-hero.png"
+            alt="Burger"
+            fill
+            priority
+            loading="eager"
+          />
+        </div>
+      </div>
+    </section>
+  );
+}
+
+export default Hero;

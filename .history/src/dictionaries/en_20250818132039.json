@@ -1,0 +1,279 @@
+{
+    "brand": {
+        "name": "Part Burger"
+    },
+    "navigation": {
+        "name": "🍔 - Part Burger",
+        "menu": "Menu",
+        "about": "About",
+        "contact": "Contact",
+        "login": "Login"
+    },
+    "hero": {
+        "title": "Part Burger",
+        "description": "Part Burger offers a unique experience with freshly made burgers prepared daily using the finest ingredients. We specialize in soft and flavorful potato buns that give our burgers an unforgettable taste. Whether you're craving a satisfying meal or looking for something new, we bring you the perfect balance of great taste and high quality.",
+        "orderNow": "order now...",
+        "learnMore": "learn more !"
+    },
+    "sections": {
+        "burger": "Burger",
+        "checkout": "Check Out",
+        "bestSellers": "Our Best Sellers",
+        "noProducts": "No Products Found",
+        "ourStory": "Our Story",
+        "aboutUs": "About Us",
+        "aboutDescription": "Lorem ipsum dolor, sit amet consectetur adipisicing elit. Facere maiores eius tempora molestiae incidunt minima, fuga deserunt. Necessitatibus saepe tempore hic eligendi repudiandae iure, accusamus recusandae nihil, neque dignissimos ratione!"
+    },
+    "contact": {
+        "title": "Contact Us",
+        "phone": "+2012121212"
+    },
+    "footer": {
+        "copy": "@ 2025 CopyWright | Yousef Mohamed ..."
+    },
+    "menu": {
+        "burger_hashi": "Hashi Burger",
+        "burger_beef": "Beef Burger",
+        "burger_pomegranate": "Pomegranate Burger",
+        "burger_chicken": "Chicken Burger",
+        "burger_crispy": "Crispy Chicken Burger",
+        "mini_burger_mix": "Mini Burgers (Hashi, Beef, Chicken – Mix)",
+        "broche_beef": "Broche Beef",
+        "broche_hashi": "Broche Hashi",
+        "broche_chicken": "Broche Chicken",
+        "broche_crispy": "Broche Crispy",
+        "side_nuggets": "6 pcs Nuggets",
+        "side_mozzarella": "Mozzarella Sticks",
+        "side_onion_rings": "Onion Rings",
+        "side_fries": "French Fries",
+        "side_dynamite_chicken": "Dynamite Chicken",
+        "side_dynamite_shrimp": "Dynamite Shrimp",
+        "side_chili_fries_beef": "Chili Fries Beef",
+        "side_chili_fries_chicken": "Chili Fries Chicken",
+        "drink_soft": "Soft Drinks",
+        "drink_water_small": "Small Water",
+        "drink_water_large": "Large Water",
+        "drink_orange_juice": "Orange Juice",
+        "kids_meal_beef": "Kids Meal Beef",
+        "kids_meal_chicken": "Kids Meal Chicken",
+        "prestige_bbq_beef": "BBQ Box Beef",
+        "prestige_bbq_chicken": "BBQ Box Chicken",
+        "addon_patty": "Beef or Chicken Patty",
+        "addon_burger_sauce": "Burger Sauce",
+        "addon_cheese_sauce": "Cheese Sauce",
+        "addon_cheese_slice": "Cheese Slice"
+    },
+    "navbar": {
+        "home": "Home",
+        "about": "About",
+        "menu": "Menu",
+        "contact": "Contact",
+        "login": "Login",
+        "register": "Register",
+        "signOut": "Sign Out",
+        "profile": "Profile",
+        "admin": "Admin"
+    },
+    "auth": {
+        "login": {
+            "title": "Welcome Back",
+            "name": {
+                "label": "Name",
+                "placeholder": "Enter your name"
+            },
+            "email": {
+                "label": "Email",
+                "placeholder": "Enter your email"
+            },
+            "password": {
+                "label": "Password",
+                "placeholder": "Enter your password"
+            },
+            "submit": "Login",
+            "authPrompt": {
+                "message": "Don't have an account? ",
+                "signUpLinkText": "Sign Up"
+            }
+        },
+        "register": {
+            "title": "Register",
+            "name": {
+                "label": "Name",
+                "placeholder": "Enter your name"
+            },
+            "email": {
+                "label": "Email",
+                "placeholder": "Enter your email"
+            },
+            "password": {
+                "label": "Password",
+                "placeholder": "Enter your password"
+            },
+            "confirmPassword": {
+                "label": "Confirm Password",
+                "placeholder": "Re-enter your password"
+            },
+            "submit": "Register",
+            "authPrompt": {
+                "message": "Already have an account? ",
+                "loginLinkText": "Login"
+            }
+        }
+    },
+    "validation": {
+        "nameRequired": "Name is required",
+        "validEmail": "Must be a valid email",
+        "passwordMinLength": "Password must be at least 6 characters",
+        "passwordMaxLength": "Password must be at most 40 characters",
+        "confirmPasswordRequired": "Confirm Password is required",
+        "passwordMismatch": "Password do not match"
+    },
+    "messages": {
+        "userNotFound": "User not found",
+        "incorrectPassword": "Incorrect password",
+        "loginSuccessful": "Login successful",
+        "unexpectedError": "An unexpected error occurred",
+        "userAlreadyExists": "User already exists.",
+        "accountCreated": "Account created successfully",
+        "updateProfileSucess": "Profile updated successfull",
+        "categoryAdded": "Category added successfully",
+        "updatecategorySucess": "Category updated successfull",
+        "deleteCategorySucess": "Category deleted successfull",
+        "productAdded": "Product added successfully",
+        "updateProductSucess": "Product updated successfull",
+        "deleteProductSucess": "Product deleted successfull",
+        "updateUserSucess": "User updated successfull",
+        "deleteUserSucess": "User deleted successfull"
+    },
+    "menuItem": {
+        "addToCart": "Add to cart"
+    },
+    "profile": {
+        "title": "Profile",
+        "form": {
+            "name": {
+                "label": "Name",
+                "placeholder": "Enter your name"
+            },
+            "email": {
+                "label": "Email",
+                "placeholder": "Enter your email"
+            },
+            "phone": {
+                "label": "Phone",
+                "placeholder": "Enter your phone number",
+                "validation": {
+                    "required": "Phone number is required",
+                    "invalid": "Please enter a valid phone number"
+                }
+            },
+            "address": {
+                "label": "Street Address",
+                "placeholder": "Enter your address",
+                "validation": {
+                    "required": "Address is required"
+                }
+            },
+            "postalCode": {
+                "label": "Postal Code",
+                "placeholder": "Enter your postal code",
+                "validation": {
+                    "required": "Postal code is required",
+                    "invalid": "Please enter a valid postal code"
+                }
+            },
+            "city": {
+                "label": "City",
+                "placeholder": "Enter your city",
+                "validation": {
+                    "required": "City is required"
+                }
+            },
+            "country": {
+                "label": "Country",
+                "placeholder": "Enter your country",
+                "validation": {
+                    "required": "Country is required"
+                }
+            }
+        }
+    },
+    "admin": {
+        "tabs": {
+            "profile": "Profile",
+            "categories": "Categories",
+            "menuItems": "Menu Items",
+            "users": "Users",
+            "orders": "Orders"
+        },
+        "categories": {
+            "form": {
+                "editName": "Change Category Name",
+                "name": {
+                    "label": "Category Name",
+                    "placeholder": "Enter category name",
+                    "validation": {
+                        "required": "Category Name is required"
+                    }
+                }
+            }
+        },
+        "menu-items": {
+            "createNewMenuItem": "Create new menu item",
+            "addItemSize": "Add item size",
+            "addExtraItem": "Add extra item",
+            "menuOption": {
+                "name": "Name",
+                "extraPrice": "Extra Price"
+            },
+            "form": {
+                "name": {
+                    "label": "Item Name",
+                    "placeholder": "Enter item name",
+                    "validation": {
+                        "required": "Item Name is required"
+                    }
+                },
+                "description": {
+                    "label": "Description Name",
+                    "placeholder": "Enter description name",
+                    "validation": {
+                        "required": "description Name is required"
+                    }
+                },
+                "basePrice": {
+                    "label": "Base Price",
+                    "placeholder": "Enter base price",
+                    "validation": {
+                        "required": "Base Price is required"
+                    }
+                },
+                "category": {
+                    "validation": {
+                        "required": "Category is required"
+                    }
+                },
+                "image": {
+                    "validation": {
+                        "required": "Product image is required"
+                    }
+                }
+            }
+        }
+    },
+    "category": "Category",
+    "save": "Save",
+    "edit": "Edit",
+    "delete": "Delete",
+    "cancel": "Cancel",
+    "sizes": "Sizes",
+    "extrasIngredients": "Extras Ingredients",
+    "create": "Create",
+    "cart": {
+        "title": "Shopping Cart",
+        "noItemsInCart": "There are no items in your cart. Add some"
+    },
+    "copyRight": "© 2024 All rights reserved",
+    "noProductsFound": "No products found",
+    "noCategoriesFound": "No categories found"
+}

@@ -1,0 +1,22 @@
+import type { Metadata } from "next";
+import "../app/globals.css";
+import Navbar from "@/components/header/Navbar";
+
+export const metadata: Metadata = {
+  title: "Order App",
+  description: "Burger Order App ",
+};
+
+export default function RootLayout({
+  children,
+}: {
+  children: React.ReactNode;
+}) {
+  return (
+    <html>
+      <body>
+        <div>{children}</div>
+      </body>
+    </html>
+  );
+}

@@ -1,0 +1,15 @@
+// components
+import BestSellers from "./_components/BestSellers";
+import Hero from "./_components/Hero";
+
+export default async function Home() {
+  const Products = await d 
+  return (
+    <main>
+      <div className="cover">
+        <Hero />
+      </div>
+      <BestSellers />
+    </main>
+  );
+}

@@ -1,0 +1,66 @@
+{
+    "brand": {
+        "name": "Part Burger"
+    },
+    "navigation": {
+        "name": "🍔 - Part Burger",
+        "menu": "Menu",
+        "about": "About",
+        "contact": "Contact",
+        "login": "Login"
+    },
+    "hero": {
+        "title": "Part Burger",
+        "description": "Part Burger offers a unique experience with freshly made burgers prepared daily using the finest ingredients. We specialize in soft and flavorful potato buns that give our burgers an unforgettable taste. Whether you're craving a satisfying meal or looking for something new, we bring you the perfect balance of great taste and high quality.",
+        "orderNow": "order now...",
+        "learnMore": "learn more !"
+    },
+    "sections": {
+        "burger": "Burger",
+        "checkout": "Check Out",
+        "bestSellers": "Our Best Sellers",
+        "noProducts": "No Products Found",
+        "ourStory": "Our Story",
+        "aboutUs": "About Us",
+        "aboutDescription": "Lorem ipsum dolor, sit amet consectetur adipisicing elit. Facere maiores eius tempora molestiae incidunt minima, fuga deserunt. Necessitatibus saepe tempore hic eligendi repudiandae iure, accusamus recusandae nihil, neque dignissimos ratione!"
+    },
+    "contact": {
+        "title": "Contact Us",
+        "phone": "+2012121212"
+    },
+    "footer": {
+        "copy": "@ 2025 CopyWright | Yousef Mohamed ..."
+    },
+    "menu": {
+        "burger_hashi": "Hashi Burger",
+        "burger_beef": "Beef Burger",
+        "burger_pomegranate": "Pomegranate Burger",
+        "burger_chicken": "Chicken Burger",
+        "burger_crispy": "Crispy Chicken Burger",
+        "mini_burger_mix": "Mini Burgers (Hashi, Beef, Chicken – Mix)",
+        "broche_beef": "Broche Beef",
+        "broche_hashi": "Broche Hashi",
+        "broche_chicken": "Broche Chicken",
+        "broche_crispy": "Broche Crispy",
+        "side_nuggets": "6 pcs Nuggets",
+        "side_mozzarella": "Mozzarella Sticks",
+        "side_onion_rings": "Onion Rings",
+        "side_fries": "French Fries",
+        "side_dynamite_chicken": "Dynamite Chicken",
+        "side_dynamite_shrimp": "Dynamite Shrimp",
+        "side_chili_fries_beef": "Chili Fries Beef",
+        "side_chili_fries_chicken": "Chili Fries Chicken",
+        "drink_soft": "Soft Drinks",
+        "drink_water_small": "Small Water",
+        "drink_water_large": "Large Water",
+        "drink_orange_juice": "Orange Juice",
+        "kids_meal_beef": "Kids Meal Beef",
+        "kids_meal_chicken": "Kids Meal Chicken",
+        "prestige_bbq_beef": "BBQ Box Beef",
+        "prestige_bbq_chicken": "BBQ Box Chicken",
+        "addon_patty": "Beef or Chicken Patty",
+        "addon_burger_sauce": "Burger Sauce",
+        "addon_cheese_sauce": "Cheese Sauce",
+        "addon_cheese_slice": "Cheese Slice"
+    }
+}

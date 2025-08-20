@@ -1,0 +1,78 @@
+generator client {
+  provider = "prisma-client-js"
+  // output   = "../src/generated/prisma"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+// models 
+
+model User {
+  id            String   @id @default(cuid())
+  email         String   @unique
+  password      String
+  name          String
+  image         String?
+  phone         String?
+  streetAddress String?
+  postalCode    String?
+  city          String?
+  country       String?
+  createdAt     DateTime @default(now())
+  updatedAt     DateTime @updatedAt
+}
+
+model Product {
+  id          String   @id @default(cuid())
+  name        String
+  description String
+  image       String
+  order       Int
+  basePrice   Float
+  createdAt   DateTime @default(now())
+  updatedAt   DateTime @updatedAt
+  sizes       Size[]
+  extras      Extra[]
+  catigory    Catigory @relation(fields: [catigoryId], references: [id])
+  catigoryId  String
+}
+
+model Size {
+  id        String       @id @default(cuid())
+  name      ProductSizes
+  price     Float
+  productId String
+  product   Product?     @relation(fields: [productId], references: [id])
+}
+
+model Extra {
+  id        String           @id @default(cuid())
+  name      ExtraIngredients
+  price     Float
+  productId String
+  product   Product?         @relation(fields: [productId], references: [id])
+}
+
+model Catigory {
+  id       String    @id @default(cuid())
+  name     String
+  order    Int       @default(autoincrement())
+  products Product[]
+}
+
+enum ProductSizes {
+  SMALL
+  MEDIUM
+  LARGE
+}
+
+enum ExtraIngredients {
+  Cheese
+  BACON
+  TOMATO
+  ONION
+  PEPPER
+}

@@ -1,0 +1,16 @@
+// components
+import Header from "@/components/header";
+import BestSellers from "./_components/BestSellers";
+import Hero from "./_components/Hero";
+
+export default function Home() {
+  return (
+    <main>
+      <div className="cover">
+        <Header />
+        <Hero />
+      </div>
+      <BestSellers />
+    </main>
+  );
+}

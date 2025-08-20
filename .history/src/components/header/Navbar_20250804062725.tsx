@@ -1,0 +1,28 @@
+import { Pages, Routes } from "@/constants/enums";
+import Link from "../link";
+
+function Navbar() {
+  const links = [
+    { id: crypto.randomUUID(), title: "Menu", href: Routes.MENU },
+    { id: crypto.randomUUID(), title: "About", href: Routes.ABOUT },
+    { id: crypto.randomUUID(), title: "Contact", href: Routes.CONTACT },
+    {
+      id: crypto.randomUUID(),
+      title: "Lggin",
+      href: `${Routes.AUTH}/${Pages.LOGIN}`,
+    },
+  ];
+  return (
+    <nav>
+      <ul>
+        {links.map((link) =>{
+            <li key={link.id}>
+                <Link href={}></Link>
+            </li>
+        })}
+      </ul>
+    </nav>
+  );
+}
+
+export default Navbar;

@@ -1,0 +1,27 @@
+"use client";
+import FormFields from "@/components/form-fields/form-fields";
+import { Pages } from "@/constants/enums";
+import useFormFields from "@/hooks/useFormFields";
+
+import { IFormField } from "@/types/app";
+import { Translations } from "@/types/translations";
+import React from "react";
+
+function Form({ translations }: { translations: Translations }) {
+  const { getFormFields } = useFormFields({
+    slug: Pages.Register,
+    translations,
+  });
+
+  return (
+    <form>
+      {getFormFields().map((field: IFormField) => (
+        <div key={field.name} className="mb-3">
+          <FormFields {...field} error={{}} />
+        </div>
+      ))}
+    </form>
+  );
+}
+
+export default Form;

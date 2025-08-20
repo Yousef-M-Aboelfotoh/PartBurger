@@ -1,0 +1,17 @@
+import { Routes } from "@/constants/enums";
+import Link from "../link";
+import React from "react";
+import Navbar from "./Navbar";
+
+function Header() {
+  return (
+    <header>
+      <div className="container flex items-center jus">
+        <Link href={Routes.ROOT}>🍔 - Part Burger</Link>
+        <Navbar />
+      </div>
+    </header>
+  );
+}
+
+export default Header;

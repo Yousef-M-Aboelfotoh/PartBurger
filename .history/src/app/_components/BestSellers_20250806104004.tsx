@@ -1,0 +1,24 @@
+import MainHeading from "@/components/main-heading";
+import Menu from "@/components/menu";
+import { formatCurrency } from "@/lib/formatter";
+import Image from "next/image";
+import { it } from "node:test";
+
+import React from "react";
+
+function BestSellers() {
+  const bestSellers = 
+   
+  return (
+    <section className="section-gap">
+      <div className="container">
+        <div className="text-center mb-4">
+          <MainHeading title="Our Best Sellers" subTitle="Check Out" />
+        </div>
+        <Menu items={bestSellers} />
+      </div>
+    </section>
+  );
+}
+
+export default BestSellers;

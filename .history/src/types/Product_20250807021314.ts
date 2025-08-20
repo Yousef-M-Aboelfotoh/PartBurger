@@ -1,0 +1,2 @@
+
+export type ProductWithRelations = Prisma

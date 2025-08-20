@@ -1,0 +1,33 @@
+{
+    "brand": {
+        "name": "برجر بارت"
+    },
+    "navigation": {
+        "menu": "القائمة",
+        "about": "من نحن",
+        "contact": "تواصل معنا",
+        "login": "تسجيل الدخول"
+    },
+    "hero": {
+        "title": "برجر بارت",
+        "description": "مطعم برجر بارت يقدم لك تجربة فريدة من نوعها مع البرجر الطازج المحضر يوميًا باستخدام أفضل المكونات. نتميز بخبز البطاطس الطري واللذيذ الذي يضيف للبرجر نكهة مميزة لا تُنسى. سواء كنت تبحث عن وجبة مشبعة أو تجربة جديدة، عندنا هتلاقي البرجر اللي بيجمع بين الطعم الرائع والجودة العالية",
+        "orderNow": "اطلب الآن...",
+        "learnMore": "اعرف المزيد!"
+    },
+    "sections": {
+        "burger": "برجر",
+        "checkout": "اكتشف",
+        "bestSellers": "الأكثر مبيعاً",
+        "noProducts": "لا توجد منتجات",
+        "ourStory": "قصتنا",
+        "aboutUs": "من نحن",
+        "aboutDescription": "لوريم إيبسوم دولور سيت أميت، كونسيكتيتور أديبيسيسينغ إيليت. فاكيري مايوريس إيوس تمبورا molestiae incidunt minima، fuga deserunt. necessitatis saepe tempore hic eligendi repudiandae iure، accusamus recusandae nihil، neque dignissimos ratione!"
+    },
+    "contact": {
+        "title": "تواصل معنا",
+        "phone": "+2012121212"
+    },
+    "footer": {
+        "copy": "@ 2025 جميع الحقوق محفوظة | يوسف محمد ..."
+    }
+}

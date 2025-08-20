@@ -1,0 +1,55 @@
+"use client";
+import { Input } from "@/components/ui/input";
+import { Label } from "@/components/ui/label";
+import { Textarea } from "@/components/ui/textarea";
+import React from "react";
+
+function CheckoutForm() {
+  return (
+    <div className="grid gap-6 bg-gray-100 rounded-md p-4">
+      <h2 className="text-2xl text-black font-semibold">Checkout</h2>
+      <form>
+        <div className="grid gap-4">
+          <div className="grid gap-1">
+            <Label className="text-accent" htmlFor="name">
+              Name
+            </Label>
+            <Input
+              id="name"
+              placeholder="name@example.com"
+              type="text"
+              autoCapitalize="none"
+              autoCorrect="off"
+            />
+          </div>
+          <div className="grid gap-1">
+            <Label className="text-accent" htmlFor="email">
+              Email
+            </Label>
+            <Input
+              id="email"
+              placeholder="name@example.com"
+              type="email"
+              autoCapitalize="none"
+              autoComplete="email"
+              autoCorrect="off"
+            />
+          </div>
+          <div className="grid gap-1">
+            <Label className="text-accent" htmlFor="adress">
+              street Adress
+            </Label>
+            <Textarea
+              id="adress"
+              placeholder="Adrees"
+              autoCapitalize="none"
+              autoCorrect="off"
+            />
+          </div>
+        </div>
+      </form>
+    </div>
+  );
+}
+
+export default CheckoutForm;

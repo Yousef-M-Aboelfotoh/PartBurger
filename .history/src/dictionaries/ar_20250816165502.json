@@ -1,0 +1,33 @@
+{
+    "brand": {
+        "name": "برجر بارت"
+    },
+    "navigation": {
+        "menu": "القائمة",
+        "about": "من نحن",
+        "contact": "تواصل معنا",
+        "login": "تسجيل الدخول"
+    },
+    "hero": {
+        "title": "برجر بارت",
+        "description": "لوريم إيبسوم دولور سيت أميت، كونسيكتيتور أديبيسيسينغ إيليت. إيبسام مايوريس كوربوريس dicta magnam quia assumenda perferendis quae architecto nihil velit molestiae explicabo culpa cupiditate nemo odio، eos unde sed، et quis dolores dolorum optio tempore ipsa؟ إيلو accusantium repudiandae، mollitia iste veritatis facilis vel distinctio! فينيام laborum، ea، maiores sed sint explicabo dolores veritatis dicta dolor، quidem quasi perferendis magnam!",
+        "orderNow": "اطلب الآن...",
+        "learnMore": "اعرف المزيد!"
+    },
+    "sections": {
+        "burger": "برجر",
+        "checkout": "تصفح",
+        "bestSellers": "الأكثر مبيعاً",
+        "noProducts": "لا توجد منتجات",
+        "ourStory": "قصتنا",
+        "aboutUs": "من نحن",
+        "aboutDescription": "لوريم إيبسوم دولور سيت أميت، كونسيكتيتور أديبيسيسينغ إيليت. فاكيري مايوريس إيوس تمبورا molestiae incidunt minima، fuga deserunt. necessitatis saepe tempore hic eligendi repudiandae iure، accusamus recusandae nihil، neque dignissimos ratione!"
+    },
+    "contact": {
+        "title": "تواصل معنا",
+        "phone": "+2012121212"
+    },
+    "footer": {
+        "copy": "@ 2025 جميع الحقوق محفوظة | يوسف محمد ..."
+    }
+}

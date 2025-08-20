@@ -1,0 +1,69 @@
+"use server";
+import { Locale } from "@/i18n.config";
+import { getCurrentLocale } from "@/lib/getCurrentLocale";
+import { db } from "@/lib/prisma";
+import getTrans from "@/lib/translation";
+import { loginSchema, signUpSchema } from "@/validations/auth";
+import bcrypt from "bcrypt";
+
+export const login = async (
+  credentials: Record<"email" | "password", string> | undefined,
+  locale: Locale
+) => {
+  const translations = await getTrans(locale);
+  const result = loginSchema(translations).safeParse(credentials);
+  if (result.success === false) {
+    return {
+      error: result.error.formErrors.fieldErrors,
+      status: 400,
+    };
+  }
+
+  // database handle
+  try {
+    const user = await db.user.findUnique({
+      where: {
+        email: result.data.email,
+      },
+    });
+    if (!user) {
+      return { massage: translations.messages.userNotFound, status: 401 };
+    }
+    const userPass = user.password;
+    const isValidPassword = await bcrypt.compare(
+      result.data.password,
+      userPass
+    );
+    if (!isValidPassword) {
+      return {
+        massage: translations.messages.incorrectPassword,
+        status: 401,
+      };
+    }
+
+    const { password, ...userWithOutPassword } = user;
+    return {
+      user: userWithOutPassword,
+      status: 200,
+      massage: translations.messages.loginSuccessful,
+    };
+  } catch (error) {
+    return { massage: translations.messages.unexpectedError, status: 500 };
+  }
+};
+
+export const signup = async (prevState: unknown, formData: FormData) => {
+  const locale = await getCurrentLocale();
+  const translations = await getTrans(locale);
+  const result = signUpSchema(translations).safeParse(
+    Object.fromEntries(formData.entries())
+  );
+  if (result.success === false) {
+    return {
+      massage: result.error.formErrors.fieldErrors,
+      error: {},
+      status: null,
+      formData: null,
+    };
+  }
+};
